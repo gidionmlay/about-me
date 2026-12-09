@@ -39,3 +39,10 @@ body.light-mode .sidebar-user .user-info {
     color: rgba(0, 0, 0, 0.78) !important;
   }
 }
+
+body.dark-mode .skill-tag {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.9) !important;
+  box-shadow: none;
+}

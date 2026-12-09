@@ -22,7 +22,7 @@ const iconMap: Record<string, JSX.Element> = {
     "Node.js": <FaNodeJs color="#339933" />,
     "Express.js": <SiExpress />,
     "PHP": <FaPhp color="#777BB4" />,
-    "Django": <SiDjango color="#092E20" />,
+    "Django": <SiDjango color="#44B78B" />,
     "PostgreSQL": <SiPostgresql color="#4169E1" />,
     "MySQL/MariaDB": <SiMysql color="#4479A1" />,
     "MongoDB": <SiMongodb color="#47A248" />,
