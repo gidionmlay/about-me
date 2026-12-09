@@ -1,0 +1,41 @@
+
+@use "../../public/assets/fonts/fonts.css";
+@use "../../public/assets/fonts/clash-display.css";
+@use "../../public/assets/fonts/inter/inter.css";
+@use "../../public/assets/icon/icomoon/style.css";
+@use "../../public/assets/css/bootstrap.min.css";
+@use "../../public/assets/css/swiper-bundle.min.css";
+@use "../../public/assets/css/animate.css";
+@use "../../public/assets/css/odometer.min.css";
+@use "../../public/assets/css/styles.css";
+@use "../../public/assets/scss/app.scss";
+
+.sidebar-user .user-info {
+  background: rgba(18, 18, 22, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  .greeting {
+    color: rgba(255, 255, 255, 0.96);
+  }
+
+  .introduce {
+    color: rgba(255, 255, 255, 0.84);
+  }
+}
+
+body.light-mode .sidebar-user .user-info {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(0, 0, 0, 0.08);
+
+  .greeting {
+    color: rgba(0, 0, 0, 0.92) !important;
+  }
+
+  .introduce {
+    color: rgba(0, 0, 0, 0.78) !important;
+  }
+}

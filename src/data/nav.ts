@@ -1,0 +1,15 @@
+export type NavItem = {
+  href: string;
+  label: string;
+  icon: string;
+  separator?: "before" | "after";
+};
+
+export const navItems: NavItem[] = [
+  { href: "#home", label: "Home", icon: "icon-home", separator: "after" },
+  { href: "#about", label: "About", icon: "icon-user-circle" },
+  { href: "#education", label: "Experience", icon: "icon-edu" },
+  { href: "#work", label: "Work", icon: "icon-high-light" },
+  { href: "#tech", label: "Skills", icon: "icon-tech-stack", separator: "after" },
+  { href: "#contact", label: "Contact", icon: "icon-send" },
+];

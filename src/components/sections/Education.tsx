@@ -1,0 +1,31 @@
+import { experienceItems } from "@/data/education";
+
+export function Education() {
+  return (
+    <div id="education" className="section-education-experience flat-spacing">
+      <div className="sect-tag text-caption fw-medium effectFade fadeUp no-div">
+        <i className="icon icon-edu" />
+        Experience
+      </div>
+
+      <div className="edu-block">
+        <h5 className="s-subtitle letter-space--2 text-black-72">Experience</h5>
+        <div className="timeline scroll-down">
+          <div className="timeline-line">
+            <div className="prg-line" />
+          </div>
+          {experienceItems.map((item, i) => (
+            <div className="timeline-item effectFade fadeUp no-div" key={i}>
+              <p className="timeline-date text-black-56">{item.period}</p>
+              <div className="timeline-dot" />
+              <div className="timeline-content">
+                <p className="timeline-role fw-medium text-black-72">{item.role}</p>
+                <p className="timeline-desc text-body-3 text-black-56">{item.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}

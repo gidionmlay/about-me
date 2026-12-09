@@ -1,0 +1,73 @@
+/**
+ * Clash Display — Indian Type Foundry
+ * https://www.fontshare.com/fonts/clash-display
+ * Licensed via the Fontshare Font License (FFL).
+ */
+
+@font-face {
+    font-family: "Clash Display";
+    font-style: normal;
+    font-weight: 200;
+    font-display: swap;
+    src: url("./clash-display/ClashDisplay-Extralight.woff2") format("woff2"),
+        url("./clash-display/ClashDisplay-Extralight.woff") format("woff"),
+        url("./clash-display/ClashDisplay-Extralight.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Clash Display";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("./clash-display/ClashDisplay-Light.woff2") format("woff2"),
+        url("./clash-display/ClashDisplay-Light.woff") format("woff"),
+        url("./clash-display/ClashDisplay-Light.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Clash Display";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("./clash-display/ClashDisplay-Regular.woff2") format("woff2"),
+        url("./clash-display/ClashDisplay-Regular.woff") format("woff"),
+        url("./clash-display/ClashDisplay-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Clash Display";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("./clash-display/ClashDisplay-Medium.woff2") format("woff2"),
+        url("./clash-display/ClashDisplay-Medium.woff") format("woff"),
+        url("./clash-display/ClashDisplay-Medium.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Clash Display";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("./clash-display/ClashDisplay-Semibold.woff2") format("woff2"),
+        url("./clash-display/ClashDisplay-Semibold.woff") format("woff"),
+        url("./clash-display/ClashDisplay-Semibold.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Clash Display";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("./clash-display/ClashDisplay-Bold.woff2") format("woff2"),
+        url("./clash-display/ClashDisplay-Bold.woff") format("woff"),
+        url("./clash-display/ClashDisplay-Bold.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Clash Display";
+    font-style: normal;
+    font-weight: 200 700;
+    font-display: swap;
+    src: url("./clash-display/ClashDisplay-Variable.woff2") format("woff2");
+}
